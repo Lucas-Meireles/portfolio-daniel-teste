@@ -1,0 +1,1 @@
+.photo{aspect-ratio:1;object-fit:cover;border-radius:var(--radius);width:100%;height:auto;display:block}.photo-empty{border:1.5px dashed var(--ink);background:var(--paper);color:var(--ink-soft);font-size:var(--text-s);text-align:center;place-content:center;justify-items:center;gap:.75rem;padding:1.5rem;display:grid}.case-photo{max-width:34rem;margin-bottom:3rem}

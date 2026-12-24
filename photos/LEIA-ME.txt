@@ -1,11 +1,13 @@
-Salve as fotos nesta pasta com estes nomes exatos. Formatos: .webp, .jpg, .jpeg ou .png.
-Use imagens quadradas, com pelo menos 1200 x 1200 px e até uns 300 KB.
+Salve as fotos nesta pasta com estes nomes exatos. O site publica apenas .webp.
+Pode salvar em .jpg, .jpeg ou .png: o build converte para .webp quadrado (1200 e 640 px)
+e move o original para a pasta fotos-originais, que fica fora do Git.
+Use imagens com pelo menos 1200 x 1200 px.
 
-daniel                              foto de perfil, na secao Sobre
+daniel                              foto de perfil, na pagina Sobre
 projeto-sql-migration-validator     estudo de caso SQL Migration Validator
 projeto-atlas                       estudo de caso Atlas
 projeto-vitta                       estudo de caso da plataforma de planos de saude
 projeto-payment-engineering         estudo de caso Engenharia de pagamentos
 
-Exemplo: public/photos/daniel.jpg
-Depois rode o build de novo. O quadrado vazio vira a foto sozinho.
+Exemplo: public/photos/daniel.jpg vira daniel.webp e daniel-640.webp.
+Para converter sem gerar o site: npm run photos
