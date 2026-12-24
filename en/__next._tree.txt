@@ -1,4 +1,4 @@
 :HL["/portfolio-daniel-teste/_next/static/media/Archivo_Variable-s.p.27hjyaxxkf_tm.woff2","font",{"crossOrigin":"","type":"font/woff2"}]
 2:[["children",{"s":"__PAGE__","h":128}]]
-1:[["children",{"s":{"n":"locale","t":"d","k":"en","s":[]},"c":"$Q2"}]]
-0:{"b":"Rk2zjxQ_QHuRhKNnPh5Pj","t":{"t":{"s":"","h":16,"c":"$Q1"}}}
+1:[["children",{"s":{"n":"locale","t":"d","k":"en","s":[]},"h":32,"c":"$Q2"}]]
+0:{"b":"3AcaYiBIoE9hOREqN4Nla","t":{"t":{"s":"","h":80,"c":"$Q1"}}}
