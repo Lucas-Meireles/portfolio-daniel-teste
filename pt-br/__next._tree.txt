@@ -1,0 +1,5 @@
+:HL["/portfolio-daniel-teste/_next/static/chunks/09tpfasr9dejh.css","style"]
+:HL["/portfolio-daniel-teste/_next/static/media/Archivo_Variable-s.p.1h4hl0m83hjjz.woff2","font",{"crossOrigin":"","type":"font/woff2"}]
+2:[["children",{"s":"__PAGE__","h":128}]]
+1:[["children",{"s":{"n":"locale","t":"d","k":"pt-br","s":[]},"h":32,"c":"$Q2"}]]
+0:{"b":"4CvgAexhdXdzOWO37QtqF","t":{"t":{"s":"","h":80,"c":"$Q1"}}}

@@ -1,0 +1,4 @@
+User-Agent: *
+Allow: /
+
+Sitemap: https://Lucas-Meireles.github.io/portfolio-daniel-teste/sitemap.xml

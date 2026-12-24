@@ -1,0 +1,7 @@
+:HL["/portfolio-daniel-teste/_next/static/chunks/09tpfasr9dejh.css","style"]
+:HL["/portfolio-daniel-teste/_next/static/media/Archivo_Variable-s.p.1h4hl0m83hjjz.woff2","font",{"crossOrigin":"","type":"font/woff2"}]
+4:[["children",{"s":"__PAGE__","h":160}]]
+3:[["children",{"s":{"n":"slug","t":"d","k":"vitta","s":[]},"h":96,"c":"$Q4"}]]
+2:[["children",{"s":"projects","h":64,"c":"$Q3"}]]
+1:[["children",{"s":{"n":"locale","t":"d","k":"en","s":[]},"h":32,"c":"$Q2"}]]
+0:{"b":"4CvgAexhdXdzOWO37QtqF","t":{"t":{"s":"","h":80,"c":"$Q1"}}}

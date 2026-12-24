@@ -1,0 +1,23 @@
+1:"$Sreact.fragment"
+2:"/portfolio-daniel-teste/_next/static/chunks/12zzghlqdi8c5.js"
+3:I[39756,["$2"],"default"]
+4:I[37457,["$2"],"default"]
+5:"/portfolio-daniel-teste/_next/static/chunks/1f7v0yxo75w4c.js"
+6:I[46708,["$2","$5"],"LostPage"]
+a:I[97367,["$2"],"OutletBoundary"]
+b:"$Sreact.suspense"
+d:"ViewportBoundary"
+e:I[97367,["$2"],"$d"]
+10:"MetadataBoundary"
+11:I[97367,["$2"],"$10"]
+13:I[68027,["$2"],"default",1]
+:HL["/portfolio-daniel-teste/_next/static/chunks/09tpfasr9dejh.css","style"]
+8:X
+9:[["children",{"s":"__PAGE__","h":512,"d":{"r":["$","$1","c",{"children":[["$","html",null,{"lang":"pt-BR","className":"_7uK10W_variable Svz5Nq_variable standalone","suppressHydrationWarning":true,"children":["$","body",null,{"children":["$","$L6",null,{}]}]}],[["$","link","0",{"rel":"stylesheet","href":"/portfolio-daniel-teste/_next/static/chunks/09tpfasr9dejh.css","precedence":"next","crossOrigin":"$undefined","nonce":"$undefined"}],["$","script","script-0",{"src":"/portfolio-daniel-teste/_next/static/chunks/1f7v0yxo75w4c.js","async":true,"nonce":"$undefined"}]],["$","$La",null,{"children":["$","$b",null,{"name":"Next.MetadataOutlet","children":"$@c"}]}]]}],"p":false,"v":null}}]]
+7:[["children",{"s":"/_not-found","h":512,"d":{"r":["$","$1","c",{"children":[null,["$","$L3",null,{"parallelRouterKey":"children","error":"$undefined","errorStyles":"$undefined","errorScripts":"$undefined","template":["$","$L4",null,{}],"templateStyles":"$undefined","templateScripts":"$undefined","notFound":"$undefined","forbidden":"$undefined","unauthorized":"$undefined"}]]}],"p":false,"v":"$8"},"c":"$Q9"}]]
+0:{"P":null,"c":["","_not-found",""],"q":"","i":false,"t":{"t":{"s":"","h":528,"d":{"r":["$","$1","c",{"children":[[["$","script","script-0",{"src":"/portfolio-daniel-teste/_next/static/chunks/12zzghlqdi8c5.js","async":true,"nonce":"$undefined"}]],["$","$L3",null,{"parallelRouterKey":"children","error":"$undefined","errorStyles":"$undefined","errorScripts":"$undefined","template":["$","$L4",null,{}],"templateStyles":"$undefined","templateScripts":"$undefined","notFound":[["$","html",null,{"lang":"pt-BR","className":"_7uK10W_variable Svz5Nq_variable standalone","suppressHydrationWarning":true,"children":["$","body",null,{"children":["$","$L6",null,{}]}]}],[["$","link","0",{"rel":"stylesheet","href":"/portfolio-daniel-teste/_next/static/chunks/09tpfasr9dejh.css","precedence":"next","crossOrigin":"$undefined","nonce":"$undefined"}]]],"forbidden":"$undefined","unauthorized":"$undefined"}]]}],"p":false,"v":null},"c":"$Q7"},"h":{"r":["$","$1","h",{"children":[["$","meta",null,{"name":"robots","content":"noindex"}],["$","$Le",null,{"children":"$Lf"}],["$","$L11",null,{"children":[["$","div",null,{"hidden":true,"children":["$","$b",null,{"name":"Next.Metadata","children":"$L12"}]}],null]}],["$","meta",null,{"name":"next-size-adjust","content":""}]]}],"p":false,"v":null}},"m":"$undefined","G":["$13",[]],"S":true,"r":"$undefined","s":"$undefined","a":"$undefined","p":"$undefined","d":"$undefined","b":"4CvgAexhdXdzOWO37QtqF"}
+8:C
+f:[["$","meta","0",{"charSet":"utf-8"}],["$","meta","1",{"name":"viewport","content":"width=device-width, initial-scale=1"}],["$","meta","2",{"name":"theme-color","content":"#082b2b"}]]
+14:I[27201,["$2"],"IconMark"]
+c:null
+12:[["$","title","0",{"children":"404 — Daniel Andrade"}],["$","meta","1",{"name":"description","content":"Página não encontrada. Page not found."}],["$","link","2",{"rel":"icon","href":"/portfolio-daniel-teste/icon.png?icon.056q88-dtburk.png","sizes":"192x192","type":"image/png"}],["$","$L14","3",{}]]
